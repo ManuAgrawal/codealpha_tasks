@@ -1,0 +1,48 @@
+body{
+font-family:Arial;
+margin:0;
+background-color: lightblue;
+}
+
+header{
+background:#333;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+nav{
+background:#555;
+text-align:center;
+padding:10px;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+section{
+padding:30px;
+}
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:10px;
+}
+
+/* Responsive */
+
+@media(max-width:600px){
+nav a{
+display:block;
+margin:5px;
+}
+}
